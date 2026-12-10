@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>آکادمی الاتقان | دوره آموزشی کتاب الاتقان فی علوم القرآن</title>
+    <meta
+      name="description"
+      content="دوره آموزشی تخصصی کتاب الاتقان فی علوم القرآن اثر جلال‌الدین سیوطی شامل ۱۹ مبحث کلیدی، موشن، گفت‌وگوی آموزشی، جزوه متنی، جزوه کاریکاتوری، فلش‌کارت و آزمون تعاملی."
+    />
+    <meta property="og:title" content="آکادمی الاتقان | دوره آموزشی کتاب الاتقان فی علوم القرآن" />
+    <meta
+      property="og:description"
+      content="دوره آموزشی تخصصی کتاب الاتقان فی علوم القرآن اثر جلال‌الدین سیوطی با ۱۹ درس ساخت‌یافته و محتوای تعاملی."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-CJthUH0u.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BCeTNCgH.css">
+  </head>
+  <body>
+    <div class="bg-canvas" aria-hidden="true">
+      <div class="bg-glow bg-glow--gold"></div>
+      <div class="bg-glow bg-glow--cyan"></div>
+      <div class="bg-grid"></div>
+    </div>
+
+    <header class="topbar" id="site-header">
+      <div class="container topbar__inner">
+        <a href="#home" class="brand" id="brand-home-link" aria-label="بازگشت به صفحه خانه آکادمی الاتقان">
+          <svg class="brand__mark" viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
+            <polygon
+              points="18,2 22.5,11.5 32,7 27.5,16.5 34,24 23.5,24.5 22,34 14.5,27 5,31 9.5,21.5 2,14 12.5,13.5"
+              fill="none"
+              stroke="#ffd700"
+              stroke-width="1.6"
+              stroke-linejoin="round"
+            />
+            <circle cx="18" cy="18" r="4.5" fill="none" stroke="#00ffe7" stroke-width="1.6" />
+          </svg>
+          <span class="brand__name">آکادمی الاتقان</span>
+        </a>
+
+        <nav class="topbar__nav" aria-label="ناوبری اصلی">
+          <a href="#home" class="topbar__link" data-nav="home">صفحه خانه</a>
+          <a href="#lessons-grid" class="topbar__link" data-nav="lessons">سرفصل ۱۹ درس</a>
+          <a href="#course-about" class="topbar__link" data-nav="about">معرفی دوره</a>
+          <a href="#lesson/47" class="topbar__link topbar__link--pilot" data-nav="pilot">درس پایلوت (نسخ ۴۷)</a>
+        </nav>
+
+        <div class="topbar__actions">
+          <button type="button" class="btn btn--gold btn--sm" id="open-enroll-header">
+            ثبت‌نام در دوره
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="app-root" class="app-main" aria-live="polite"></main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <p class="site-footer__copy">آکادمی الاتقان — دوره آموزشی کتاب الاتقان فی علوم القرآن اثر جلال‌الدین سیوطی</p>
+        <div class="site-footer__links">
+          <a href="#home" class="site-footer__link">صفحه خانه</a>
+          <span class="sep" aria-hidden="true">·</span>
+          <a href="#lesson/47" class="site-footer__link">درس پایلوت: نسخ ۴۷</a>
+          <span class="sep" aria-hidden="true">·</span>
+          <button type="button" class="site-footer__link site-footer__btn" id="open-enroll-footer">ثبت‌نام در دوره</button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Enrollment Modal -->
+    <div class="modal-backdrop" id="enroll-modal" role="dialog" aria-modal="true" aria-labelledby="enroll-modal-title" hidden>
+      <div class="modal-panel">
+        <div class="modal-panel__head">
+          <h2 class="modal-panel__title" id="enroll-modal-title">ثبت‌نام در دوره جامع آکادمی الاتقان</h2>
+          <button type="button" class="icon-close" id="close-enroll-modal" aria-label="بستن پنجره">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <div id="enroll-form-wrap">
+          <p class="modal-panel__lead">
+            دسترسی کامل به هر ۱۹ مبحث کلیدی کتاب «الاتقان فی علوم القرآن» اثر سیوطی همراه با موشن آموزشی، گفت‌وگوی آموزشی، جزوه متنی، جزوه کاریکاتوری، فلش‌کارت و آزمون‌های ده‌سؤالی.
+          </p>
+
+          <div class="enroll-summary">
+            <div class="enroll-summary__item">
+              <span class="enroll-summary__label">تعداد مباحث دوره</span>
+              <strong class="enroll-summary__val">۱۹ درس ساخت‌یافته</strong>
+            </div>
+            <div class="enroll-summary__item">
+              <span class="enroll-summary__label">ساختار هر درس</span>
+              <strong class="enroll-summary__val">۶ بخش آموزشی کامل</strong>
+            </div>
+            <div class="enroll-summary__item">
+              <span class="enroll-summary__label">وضعیت درس پایلوت</span>
+              <strong class="enroll-summary__val enroll-summary__val--gold">نسخ ۴۷ (آماده مطالعه)</strong>
+            </div>
+          </div>
+
+          <form id="enroll-form" class="enroll-form" novalidate>
+            <div class="form-field">
+              <label for="enroll-name" class="form-label">نام و نام خانوادگی</label>
+              <input id="enroll-name" name="fullName" type="text" class="form-input" placeholder="مثلاً: محمدرضا کریمی" required />
+            </div>
+            <div class="form-field">
+              <label for="enroll-phone" class="form-label">شماره همراه</label>
+              <input id="enroll-phone" name="phone" type="tel" dir="ltr" class="form-input form-input--ltr" placeholder="09123456789" required />
+            </div>
+            <div class="form-field">
+              <label for="enroll-email" class="form-label">نشانی ایمیل (اختیاری)</label>
+              <input id="enroll-email" name="email" type="email" dir="ltr" class="form-input form-input--ltr" placeholder="name@example.com" />
+            </div>
+            <p class="form-error" id="enroll-error" role="alert" hidden></p>
+            <div class="modal-panel__actions">
+              <button type="submit" class="btn btn--gold btn--lg">تکمیل پیش‌ثبت‌نام در دوره</button>
+              <button type="button" class="btn btn--ghost" id="cancel-enroll-modal">انصراف</button>
+            </div>
+          </form>
+        </div>
+
+        <div id="enroll-success-wrap" class="enroll-success" hidden>
+          <div class="enroll-success__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
+              <circle cx="24" cy="24" r="21" stroke="#00ffe7" stroke-width="2.2" />
+              <path d="M15 24.5L21 30.5L33.5 18" stroke="#ffd700" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="enroll-success__title">درخواست ثبت‌نام شما ثبت شد</h3>
+          <p class="enroll-success__text" id="enroll-success-msg"></p>
+          <div class="modal-panel__actions">
+            <a href="#lesson/47" class="btn btn--cyan" id="go-pilot-after-enroll">ورود به درس پایلوت (نسخ ۴۷)</a>
+            <button type="button" class="btn btn--ghost" id="close-enroll-success">بستن</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </body>
+</html>
