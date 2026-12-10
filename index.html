@@ -14,6 +14,8 @@
       content="دوره آموزشی تخصصی کتاب الاتقان فی علوم القرآن اثر جلال‌الدین سیوطی با ۱۹ درس ساخت‌یافته و محتوای تعاملی."
     />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://amirmahdavi1.github.io/al-itqan-academy/" />
+    <link rel="canonical" href="https://amirmahdavi1.github.io/al-itqan-academy/" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,8 +23,8 @@
       href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-CJthUH0u.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BCeTNCgH.css">
+    <script type="module" crossorigin src="./assets/index-aqpjqmVr.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-OguACO0U.css">
   </head>
   <body>
     <div class="bg-canvas" aria-hidden="true">
@@ -66,7 +68,18 @@
 
     <footer class="site-footer">
       <div class="container site-footer__inner">
-        <p class="site-footer__copy">آکادمی الاتقان — دوره آموزشی کتاب الاتقان فی علوم القرآن اثر جلال‌الدین سیوطی</p>
+        <div class="site-footer__brand">
+          <p class="site-footer__copy">آکادمی الاتقان — دوره آموزشی کتاب الاتقان فی علوم القرآن اثر جلال‌الدین سیوطی</p>
+          <a
+            href="https://amirmahdavi1.github.io/al-itqan-academy/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="site-footer__url"
+            dir="ltr"
+          >
+            https://amirmahdavi1.github.io/al-itqan-academy/
+          </a>
+        </div>
         <div class="site-footer__links">
           <a href="#home" class="site-footer__link">صفحه خانه</a>
           <span class="sep" aria-hidden="true">·</span>
@@ -76,6 +89,32 @@
         </div>
       </div>
     </footer>
+
+    <!-- Mobile Sticky CTA Bar -->
+    <div class="mobile-sticky-cta" id="mobile-sticky-cta" role="region" aria-label="دسترسی سریع ثبت‌نام و درس پایلوت">
+      <a href="#lesson/47" class="btn btn--cyan btn--sm mobile-sticky-cta__btn">
+        مشاهده رایگان درس پایلوت
+      </a>
+      <button type="button" class="btn btn--gold btn--sm mobile-sticky-cta__btn" id="open-enroll-mobile">
+        پیش‌ثبت‌نام دوره
+      </button>
+    </div>
+
+    <!-- Fullscreen SVG Lightbox -->
+    <div class="svg-lightbox" id="svg-lightbox" role="dialog" aria-modal="true" aria-labelledby="svg-lightbox-title" hidden>
+      <div class="svg-lightbox__panel">
+        <div class="svg-lightbox__head">
+          <h2 class="svg-lightbox__title" id="svg-lightbox-title">نمای بزرگ نمودار آموزشی</h2>
+          <button type="button" class="icon-close" id="close-svg-lightbox" aria-label="بستن نمای بزرگ">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <div class="svg-lightbox__stage" id="svg-lightbox-stage"></div>
+      </div>
+    </div>
 
     <!-- Enrollment Modal -->
     <div class="modal-backdrop" id="enroll-modal" role="dialog" aria-modal="true" aria-labelledby="enroll-modal-title" hidden>
@@ -98,7 +137,7 @@
           <div class="enroll-summary">
             <div class="enroll-summary__item">
               <span class="enroll-summary__label">تعداد مباحث دوره</span>
-              <strong class="enroll-summary__val">۱۹ درس ساخت‌یافته</strong>
+              <strong class="enroll-summary__val">۱۹ درس کامل</strong>
             </div>
             <div class="enroll-summary__item">
               <span class="enroll-summary__label">ساختار هر درس</span>
@@ -124,6 +163,7 @@
               <input id="enroll-email" name="email" type="email" dir="ltr" class="form-input form-input--ltr" placeholder="name@example.com" />
             </div>
             <p class="form-error" id="enroll-error" role="alert" hidden></p>
+            <p class="enroll-sms-note">لینک دسترسی و اطلاع‌رسانی بازگشایی دوره از طریق پیامک ارسال می‌شود.</p>
             <div class="modal-panel__actions">
               <button type="submit" class="btn btn--gold btn--lg">تکمیل پیش‌ثبت‌نام در دوره</button>
               <button type="button" class="btn btn--ghost" id="cancel-enroll-modal">انصراف</button>
@@ -138,7 +178,7 @@
               <path d="M15 24.5L21 30.5L33.5 18" stroke="#ffd700" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
             </svg>
           </div>
-          <h3 class="enroll-success__title">درخواست ثبت‌نام شما ثبت شد</h3>
+          <h3 class="enroll-success__title">درخواست پیش‌ثبت‌نام شما ثبت شد</h3>
           <p class="enroll-success__text" id="enroll-success-msg"></p>
           <div class="modal-panel__actions">
             <a href="#lesson/47" class="btn btn--cyan" id="go-pilot-after-enroll">ورود به درس پایلوت (نسخ ۴۷)</a>
